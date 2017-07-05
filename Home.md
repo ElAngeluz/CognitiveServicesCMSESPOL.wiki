@@ -5,7 +5,7 @@ se pueden enviar 20 peticiones por minute despues de es esto el servicio queda b
 
 # Conexión al API
 
-actualmente se requieren dos variables la "EmotionApiKey" contiene la llave al servicio esta programada para que que se renueve despues del 14 de Julio del 2017
+actualmente se requieren dos variables: la "EmotionApiKey" contiene la llave al servicio esta programada para que que se renueve despues del 14 de Julio del 2017 y la "AuthenticationTokenEndpoint" que es la dirección a donde se envia la imagen, se encuentran en la clase Constant.
 
 ```csharp
 public static readonly string EmotionApiKey = "40022ef2c1a54c7abdeb35f7e4a11043";
