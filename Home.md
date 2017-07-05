@@ -1,6 +1,6 @@
 Welcome to the CognitiveServicesCMSESPOL wiki!
 
-#Uso del app
+# Uso del app
 se pueden enviar 20 peticiones por minute despues de es esto el servicio queda bloqueado.
 
 # Conexión al API
